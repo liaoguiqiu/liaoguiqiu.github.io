@@ -6,7 +6,7 @@ subtitle: <a href='https://www.med.upenn.edu/pcaso/'>PCASO Lab</a>, <a href='htt
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: profile_pic.jpg
   image_circular: false
   more_info: >
     <p>Postdoctoral Researcher</p>
